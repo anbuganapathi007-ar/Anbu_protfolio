@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANBU GANAPATHI - Web Developer Portfolio">
+  <title>ANBU GANAPATHI | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">ANBU<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <div class="availability">
+          <span class="status-dot"></span>
+          Welcome to my portfolio
+        </div>
+
+        <p class="intro-text">HELLO, I'M</p>
+        <h1>ANBU<br><span>GANAPATHI</span></h1>
+
+        <h2>I'm a <span class="typing-text" id="typingText">Web Developer</span></h2>
+
+        <p class="hero-description">
+          I create modern, responsive and user-friendly websites
+          with creative designs and smooth digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work <span>↗</span></a>
+          <a href="#contact" class="btn btn-outline">Let's Connect</a>
+        </div>
+
+        <div class="social-text">
+          <span>CREATIVE</span>
+          <i></i>
+          <span>PASSIONATE</span>
+          <i></i>
+          <span>DEVELOPER</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-orbit orbit-one"></div>
+        <div class="photo-orbit orbit-two"></div>
+
+        <div class="photo-frame">
+          <img src="images/profile.png" alt="Anbu Ganapathi - Web Developer"
+               onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';">
+          <div class="photo-fallback" id="photoFallback">AG</div>
+        </div>
+
+        <div class="floating-card card-top">
+          <span class="card-icon">✦</span>
+          <div>
+            <strong>Creative</strong>
+            <small>Problem Solver</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="card-icon">⌘</span>
+          <div>
+            <strong>Web Developer</strong>
+            <small>Building the web</small>
+          </div>
+        </div>
+
+        <div class="circle-decoration"></div>
+      </div>
+    </section>
+
+    <section class="about section container" id="about">
+      <div class="section-heading">
+        <span class="section-label">GET TO KNOW ME</span>
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-card">
+        <div class="about-number">01</div>
+        <div class="about-content">
+          <h3>Turning ideas into digital experiences.</h3>
+          <p>
+            I'm Anbu Ganapathi, a Web Developer passionate about creating
+            attractive and responsive websites. I enjoy learning new
+            technologies, solving problems and turning creative ideas
+            into real-world web projects.
+          </p>
+          <p>
+            My goal is to continuously improve my development skills
+            and build useful digital experiences.
+          </p>
+          <a href="#contact" class="text-link">Let's work together <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section container" id="skills">
+      <div class="section-heading">
+        <span class="section-label">MY EXPERTISE</span>
+        <h2>Skills & <span>Technologies</span></h2>
+        <p>Technologies I'm learning and using to build websites.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-symbol">5</span>
+          <h3>HTML5</h3>
+          <p>Web Structure</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-symbol">#</span>
+          <h3>CSS3</h3>
+          <p>Modern Styling</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-symbol">JS</span>
+          <h3>JavaScript</h3>
+          <p>Interactive Websites</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-symbol">N</span>
+          <h3>Node.js</h3>
+          <p>Backend Development</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-symbol">M</span>
+          <h3>MongoDB</h3>
+          <p>Database</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-symbol">G</span>
+          <h3>Git & GitHub</h3>
+          <p>Version Control</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section container" id="projects">
+      <div class="section-heading">
+        <span class="section-label">WHAT I'VE BUILT</span>
+        <h2>Featured <span>Projects</span></h2>
+        <p>A selection of my web development projects.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-preview preview-one">
+            <span>ANRAYA</span>
+            <small>STITCHING STUDIO</small>
+            <div class="preview-line"></div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">WEB DEVELOPMENT</span>
+            <h3>ANRAYA STITCHING STUDIO</h3>
+            <p>A tailoring website concept with appointment booking and admin management.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-two">
+            <span class="flames-title">AR FLAMES</span>
+            <small>DISCOVER YOUR CONNECTION</small>
+            <div class="heart-shape">♡</div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">WEB APPLICATION</span>
+            <h3>AR FLAMES</h3>
+            <p>An interactive name-based FLAMES application with a modern interface.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-three">
+            <span>MY PORTFOLIO</span>
+            <small>PERSONAL WEBSITE</small>
+            <div class="preview-code">&lt;/&gt;</div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">PERSONAL PROJECT</span>
+            <h3>DEVELOPER PORTFOLIO</h3>
+            <p>A personal space to showcase my skills, projects and development journey.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section container" id="contact">
+      <div class="contact-box">
+        <span class="section-label">HAVE A PROJECT IN MIND?</span>
+        <h2>Let's Build Something <span>Amazing.</span></h2>
+        <p>I'm always interested in learning, creating and exploring new ideas.</p>
+        <a href="mailto:anbuganapathi007@gmail.com" class="btn btn-primary">
+          Contact Me <span>↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">ANBU<span>.</span></a>
+      <p>Designed & Built by ANBU GANAPATHI</p>
+      <p>© <span id="year"></span> All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
