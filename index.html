@@ -7,11 +7,34 @@
   <meta name="description" content="ANBU GANAPATHI - Web Developer Portfolio">
   <title>ANBU GANAPATHI | Web Developer</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="3d.css">
+  <link rel="preload" as="image" href="images/profile.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <!-- CINEMATIC INTRO: styling and animation are provided in style.css / script.js -->
+  <div class="cinematic-intro" id="cinematicIntro" aria-label="Portfolio introduction">
+    <canvas class="intro-particles" id="introParticles" aria-hidden="true"></canvas>
+    <div class="intro-grid" aria-hidden="true"></div>
+    <div class="intro-glow intro-glow-blue" aria-hidden="true"></div>
+    <div class="intro-glow intro-glow-pink" aria-hidden="true"></div>
+    <div class="intro-content">
+      <p class="intro-kicker">WELCOME TO THE WORLD OF</p>
+      <h1 class="intro-name" aria-label="Anbu Ganapathi">
+        <span>ANBU</span> <span>GANAPATHI</span>
+      </h1>
+      <div class="intro-divider"><span></span></div>
+      <p class="intro-portfolio">PORTFOLIO</p>
+      <p class="intro-year">CREATIVE DEVELOPER <i></i> DIGITAL EXPERIENCES</p>
+    </div>
+    <div class="intro-scanline" aria-hidden="true"></div>
+    <div class="intro-corner intro-corner-tl" aria-hidden="true">AG / 01</div>
+    <div class="intro-corner intro-corner-br" aria-hidden="true">SCROLL TO EXPLORE</div>
+  </div>
+  <canvas class="ambient-particles" id="ambientParticles" aria-hidden="true"></canvas>
+
 
   <div class="background-glow glow-one"></div>
   <div class="background-glow glow-two"></div>
@@ -171,6 +194,7 @@
 
       <div class="projects-grid">
         <article class="project-card">
+          <a class="card-link" href="https://anraya-stitching-1.onrender.com" target="_blank" rel="noopener" aria-label="Open ANRAYA Stitching Studio"></a>
           <div class="project-preview preview-one">
             <span>ANRAYA</span>
             <small>STITCHING STUDIO</small>
@@ -187,6 +211,7 @@
         </article>
 
         <article class="project-card">
+          <a class="card-link" href="https://ar-flames.netlify.app" target="_blank" rel="noopener" aria-label="Open AR Flames"></a>
           <div class="project-preview preview-two">
             <span class="flames-title">AR FLAMES</span>
             <small>DISCOVER YOUR CONNECTION</small>
@@ -203,6 +228,7 @@
         </article>
 
         <article class="project-card">
+          <a class="card-link" href="https://anbuganapathi007-ar.github.io/Anbu_protfolio/" target="_blank" rel="noopener" aria-label="Open Developer Portfolio"></a>
           <div class="project-preview preview-three">
             <span>MY PORTFOLIO</span>
             <small>PERSONAL WEBSITE</small>
@@ -241,5 +267,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="3d.js"></script>
 </body>
 </html>
