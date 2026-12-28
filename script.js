@@ -67,3 +67,51 @@ if (heroVisual && photoFrame && !reduceMotion) {
     photoFrame.style.transform = "rotateX(0) rotateY(0) scale(1)";
   });
 }
+
+
+/* Cinematic scroll reveal + interactive 3D cards */
+(() => {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const revealTargets = document.querySelectorAll(
+    ".hero-content, .hero-visual, .section-heading, .about-card, .skill-card, .project-card, .contact-box"
+  );
+
+  revealTargets.forEach((el, index) => {
+    el.classList.add("reveal");
+    if (el.classList.contains("skill-card") || el.classList.contains("project-card")) {
+      el.style.transitionDelay = `${(index % 3) * 90}ms`;
+    }
+  });
+
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.13 });
+    revealTargets.forEach(el => observer.observe(el));
+  } else {
+    revealTargets.forEach(el => el.classList.add("is-visible"));
+  }
+
+  if (!reduceMotion && window.matchMedia("(hover: hover)").matches) {
+    document.querySelectorAll(".skill-card, .project-card").forEach(card => {
+      card.addEventListener("pointermove", event => {
+        const rect = card.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+        card.style.setProperty("--spot-x", `${x * 100}%`);
+        card.style.setProperty("--spot-y", `${y * 100}%`);
+        const rx = (0.5 - y) * 5;
+        const ry = (x - 0.5) * 7;
+        card.style.transform = `translateY(-8px) perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+      });
+      card.addEventListener("pointerleave", () => {
+        card.style.transform = "";
+      });
+    });
+  }
+})();
